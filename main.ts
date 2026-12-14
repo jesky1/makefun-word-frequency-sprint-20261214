@@ -51,7 +51,7 @@ while (i < n) {
 // top 10: count desc, word asc
 const top = []; // {s,l,c}
 function wordCmp(aS, aL, bS, bL) {
-  const m = aL < bL ? aL : bL;
+  const m = Math.min(aL, bL);
   for (let k = 0; k < m; k++) {
     const d = buf[aS + k] - buf[bS + k];
     if (d !== 0) return d;
